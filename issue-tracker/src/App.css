@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eaf0f8;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+.app-container {
+  max-width: 750px;
+  margin: 20px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #0002;
+}
+h1 {
+  text-align: center;
+  color: #2563eb;
+}
+h2 {
+  color: #263b5e;
+  margin-top: 25px;
+}
+.subtitle {
+  text-align: center;
+  color: #777;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #ddd;
+  margin: 25px 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+th {
+  background: #2563eb;
+  color: white;
+}
+tr:nth-child(even) {
+  background: #f5f8ff;
+}
+.open-status, .closed-status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.open-status {
+  background: #dcfce7;
+  color: #15803d;
+}
+.closed-status {
+  background: #fee2e2;
+  color: #dc2626;
+}
+form {
+  background: #f8faff;
+  padding: 20px;
+  border-radius: 10px;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+input, select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+input:focus, select:focus {
+  outline: 1px solid #2563eb;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+@media (max-width: 600px) {
+  body {
+      padding: 10px;
+  }
+  .app-container {
+      padding: 18px;
+  }
+}

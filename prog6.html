@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Calculator</title>
+<style>
+body {
+    font-family: Arial;
+    background: #eaf0f8;
+    text-align: center;
+}
+.container {
+    width: 420px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #aaa;
+}
+h2 {
+    color: #172554;
+}
+input {
+    width: 85%;
+    padding: 12px;
+    margin: 10px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.operations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+button {
+    padding: 18px 8px;
+    border: none;
+    border-radius: 10px;
+    background: #dbeafe;
+    color: #1e40af;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background: #2563eb;
+    color: white;
+    transform: scale(1.04);
+}
+.result {
+    margin-top: 25px;
+    padding: 18px;
+    background: #172554;
+    color: white;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+    <p>K R HIMA<br>1BI24CS091</p>
+<div class="container">
+    <h2>Simple Calculator</h2>
+    <input type="number" id="a"
+    placeholder="Enter First Number">
+    <input type="number" id="b"
+    placeholder="Enter Second Number">
+    <h3>Select Operation</h3>
+    <div class="operations">
+        <button onclick="cal('+')">+ Sum</button>
+        <button onclick="cal('-')">− Difference</button>
+        <button onclick="cal('*')">× Product</button>
+        <button onclick="cal('/')">÷ Quotient</button>
+        <button onclick="cal('%')">% Remainder</button>
+        <button onclick="cal('**')">xʸ Power</button>
+        <button onclick="cal('sqrt')">√ Square Root</button>
+        <button onclick="cal('square')">x² Square</button>
+    </div>
+    <div class="result" id="result">
+        Result: 
+    </div>
+</div>
+<script>
+function cal(op) {
+    var a = Number(document.getElementById("a").value);
+    var b = Number(document.getElementById("b").value);
+    var r;
+    if (document.getElementById("a").value === "") {
+        r = "Enter first number";
+    }
+    else if (
+        op !== 'sqrt' &&
+        op !== 'square' &&
+        document.getElementById("b").value === ""
+    ) {
+        r = "Enter second number";
+    }
+    else {
+        switch(op) {
+            case '+':
+                r = a + b;
+                break;
+            case '-':
+                r = a - b;
+                break;
+            case '*':
+                r = a * b;
+                break;
+            case '/':
+                r = b == 0 ?
+                "Cannot divide by zero" : a / b;
+                break;
+            case '%':
+                r = b == 0 ?
+                "Cannot divide by zero" : a % b;
+                break;
+            case '**':
+                r = a ** b;
+                break;
+            case 'sqrt':
+                r = a < 0 ?
+                "Invalid input" : Math.sqrt(a);
+                break;
+            case 'square':
+                r = a * a;
+                break;
+        }
+    }
+    document.getElementById("result").innerHTML =
+    "Result: " + r;
+}
+</script>
+</body>
+</html>
