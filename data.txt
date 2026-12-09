@@ -1,0 +1,2 @@
+welcome to AJAX Programming
+This text is loaded from a text file using AJAX
